@@ -1,0 +1,639 @@
+{
+  "checkedAt": "2026-12-01T21:59:32.390Z",
+  "from": "2026-12-01",
+  "to": "2026-12-31",
+  "errors": [],
+  "counts": {
+    "gospel": 31,
+    "reading": 31,
+    "saint": 31,
+    "calendar": 39
+  },
+  "days": [
+    {
+      "date": "2026-12-01",
+      "reference": "Lucas 10, 21-24",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 201,
+      "reflectionWords": 533,
+      "image": null,
+      "saintImage": null
+    },
+    {
+      "date": "2026-12-02",
+      "reference": "Mateo 15, 29-37",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 204,
+      "reflectionWords": 518,
+      "image": null,
+      "saintImage": null
+    },
+    {
+      "date": "2026-12-03",
+      "reference": "Mateo 7, 21. 24-27",
+      "season": "Adviento",
+      "color": "Blanco",
+      "prayerWords": 201,
+      "reflectionWords": 482,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/03122026.png"
+    },
+    {
+      "date": "2026-12-04",
+      "reference": "Mateo 9, 27-31",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 171,
+      "reflectionWords": 594,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/04122026.png"
+    },
+    {
+      "date": "2026-12-05",
+      "reference": "Mateo 9, 35–10, 1. 6-8",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 214,
+      "reflectionWords": 559,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/05122026.png"
+    },
+    {
+      "date": "2026-12-06",
+      "reference": "Marcos 1, 1-8",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 196,
+      "reflectionWords": 570,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/06122026.png"
+    },
+    {
+      "date": "2026-12-07",
+      "reference": "Lucas 5, 17-26",
+      "season": "Adviento",
+      "color": "Blanco",
+      "prayerWords": 196,
+      "reflectionWords": 561,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/07122026.png"
+    },
+    {
+      "date": "2026-12-08",
+      "reference": "Lucas 1, 26-38",
+      "season": "Adviento",
+      "color": "Blanco",
+      "prayerWords": 194,
+      "reflectionWords": 508,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/08122026.png"
+    },
+    {
+      "date": "2026-12-09",
+      "reference": "Mateo 11, 28-30",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 210,
+      "reflectionWords": 500,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/09122026.png"
+    },
+    {
+      "date": "2026-12-10",
+      "reference": "Mateo 11, 11-15",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 200,
+      "reflectionWords": 570,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/10122026.png"
+    },
+    {
+      "date": "2026-12-11",
+      "reference": "Mateo 11, 16-19",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 242,
+      "reflectionWords": 491,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/11122026.png"
+    },
+    {
+      "date": "2026-12-12",
+      "reference": "Lucas 1, 39-48",
+      "season": "Adviento",
+      "color": "Blanco",
+      "prayerWords": 191,
+      "reflectionWords": 550,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/12122026.png"
+    },
+    {
+      "date": "2026-12-13",
+      "reference": "Juan 1, 6-8. 19-28",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 205,
+      "reflectionWords": 552,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/13122026.png"
+    },
+    {
+      "date": "2026-12-14",
+      "reference": "Mateo 21, 23-27",
+      "season": "Adviento",
+      "color": "Blanco",
+      "prayerWords": 205,
+      "reflectionWords": 490,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/14122026.png"
+    },
+    {
+      "date": "2026-12-15",
+      "reference": "Mateo 21, 28-32",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 212,
+      "reflectionWords": 545,
+      "image": null,
+      "saintImage": null
+    },
+    {
+      "date": "2026-12-16",
+      "reference": "Lucas 7, 19-23",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 199,
+      "reflectionWords": 530,
+      "image": null,
+      "saintImage": null
+    },
+    {
+      "date": "2026-12-17",
+      "reference": "Mateo 1, 1-17",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 208,
+      "reflectionWords": 585,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/17122026.png"
+    },
+    {
+      "date": "2026-12-18",
+      "reference": "Mateo 1, 18-24",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 187,
+      "reflectionWords": 504,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/18122026.png"
+    },
+    {
+      "date": "2026-12-19",
+      "reference": "Lucas 1, 5-25",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 201,
+      "reflectionWords": 553,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/19122026.png"
+    },
+    {
+      "date": "2026-12-20",
+      "reference": "Lucas 1, 26-38",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 199,
+      "reflectionWords": 573,
+      "image": null,
+      "saintImage": null
+    },
+    {
+      "date": "2026-12-21",
+      "reference": "Lucas 1, 39-45",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 238,
+      "reflectionWords": 477,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/21122026.png"
+    },
+    {
+      "date": "2026-12-22",
+      "reference": "Lucas 1, 46-56",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 206,
+      "reflectionWords": 549,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/22122026.png"
+    },
+    {
+      "date": "2026-12-23",
+      "reference": "Lucas 1, 57-66",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 180,
+      "reflectionWords": 548,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/23122026.png"
+    },
+    {
+      "date": "2026-12-24",
+      "reference": "Lucas 1, 67-79",
+      "season": "Adviento",
+      "color": "Morado",
+      "prayerWords": 216,
+      "reflectionWords": 589,
+      "image": null,
+      "saintImage": null
+    },
+    {
+      "date": "2026-12-25",
+      "reference": "Juan 1, 1-18",
+      "season": "Navidad",
+      "color": "Blanco",
+      "prayerWords": 205,
+      "reflectionWords": 573,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/25122026.png"
+    },
+    {
+      "date": "2026-12-26",
+      "reference": "Mateo 10, 17-22",
+      "season": "Navidad",
+      "color": "Rojo",
+      "prayerWords": 187,
+      "reflectionWords": 562,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/26122026.png"
+    },
+    {
+      "date": "2026-12-27",
+      "reference": "Lucas 2, 22-40",
+      "season": "Navidad",
+      "color": "Blanco",
+      "prayerWords": 222,
+      "reflectionWords": 579,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/27122026.png"
+    },
+    {
+      "date": "2026-12-28",
+      "reference": "Mateo 2, 13-18",
+      "season": "Navidad",
+      "color": "Rojo",
+      "prayerWords": 191,
+      "reflectionWords": 549,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/28122026.png"
+    },
+    {
+      "date": "2026-12-29",
+      "reference": "Lucas 2, 22-35",
+      "season": "Navidad",
+      "color": "Blanco",
+      "prayerWords": 227,
+      "reflectionWords": 520,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/29122026.png"
+    },
+    {
+      "date": "2026-12-30",
+      "reference": "Lucas 2, 36-40",
+      "season": "Navidad",
+      "color": "Blanco",
+      "prayerWords": 196,
+      "reflectionWords": 541,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/30122026.png"
+    },
+    {
+      "date": "2026-12-31",
+      "reference": "Juan 1, 1-18",
+      "season": "Navidad",
+      "color": "Blanco",
+      "prayerWords": 185,
+      "reflectionWords": 505,
+      "image": null,
+      "saintImage": "/images/santo-del-dia/31122026.png"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-01",
+      "title": "Martes de la semana I de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Miércoles de la semana I de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "San Francisco Javier, presbítero",
+      "celebration_type": "memorial",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Viernes de la semana I de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-04",
+      "title": "San Juan Damasceno, presbítero y doctor de la Iglesia",
+      "celebration_type": "optional_memorial",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Sábado de la semana I de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Segundo domingo de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-07",
+      "title": "San Ambrosio, obispo y doctor de la Iglesia",
+      "celebration_type": "memorial",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Inmaculada Concepción de la Bienaventurada Virgen María",
+      "celebration_type": "solemnity",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Miércoles de la semana II de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-09",
+      "title": "San Juan Diego Cuauhtlatoatzin",
+      "celebration_type": "optional_memorial",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Jueves de la semana II de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Nuestra Señora de Loreto",
+      "celebration_type": "optional_memorial",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Viernes de la semana II de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "San Dámaso I, papa",
+      "celebration_type": "optional_memorial",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Nuestra Señora de Guadalupe, Patrona de América",
+      "celebration_type": "feast",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Tercer domingo de Adviento (Gaudete)",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": "San Juan de la Cruz, presbítero y doctor de la Iglesia",
+      "celebration_type": "memorial",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Martes de la semana III de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Miércoles de la semana III de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Feria de Adviento del 17 de diciembre",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Feria de Adviento del 18 de diciembre",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Feria de Adviento del 19 de diciembre",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Cuarto domingo de Adviento",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Feria de Adviento del 21 de diciembre",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Conmemoración facultativa de san Pedro Canisio",
+      "celebration_type": "optional_memorial",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Feria de Adviento del 22 de diciembre",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Feria de Adviento del 23 de diciembre",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Conmemoración facultativa de san Juan de Kety",
+      "celebration_type": "optional_memorial",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Feria de Adviento del 24 de diciembre",
+      "celebration_type": "special",
+      "liturgical_color": "Morado",
+      "liturgical_season": "Adviento",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Natividad del Señor",
+      "celebration_type": "solemnity",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Navidad",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-26",
+      "title": "San Esteban, protomártir",
+      "celebration_type": "feast",
+      "liturgical_color": "Rojo",
+      "liturgical_season": "Navidad",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Sagrada Familia de Jesús, María y José",
+      "celebration_type": "feast",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Navidad",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Santos Inocentes, mártires",
+      "celebration_type": "feast",
+      "liturgical_color": "Rojo",
+      "liturgical_season": "Navidad",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Día 5 de la Octava de Navidad",
+      "celebration_type": "special",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Navidad",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Conmemoración facultativa de santo Tomás Becket",
+      "celebration_type": "optional_memorial",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Navidad",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Día 6 de la Octava de Navidad",
+      "celebration_type": "special",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Navidad",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Día 7 de la Octava de Navidad",
+      "celebration_type": "special",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Navidad",
+      "is_local_celebration": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Conmemoración facultativa de san Silvestre I, papa",
+      "celebration_type": "optional_memorial",
+      "liturgical_color": "Blanco",
+      "liturgical_season": "Navidad",
+      "is_local_celebration": false
+    }
+  ],
+  "ready": true
+}

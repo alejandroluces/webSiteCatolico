@@ -8,6 +8,29 @@ const noWait = async () => {};
 const { extractPdfUrl, downloadPdf, preparePdfMessage, extractReadings } = require('./dominicosPdf');
 const pdfUrl = 'https://www.dominicos.org/predicacion/pdf-evangelio-del-dia/16-10-2026.pdf';
 const fakePdf = Buffer.from('%PDF-1.4\nfixture\n%%EOF');
+test('Chile PDFs select Guadalupe, morning Advent, Christmas day and cycle B Holy Family', async () => {
+  const expected = { '12': /Lucas 1, 39-48/, '24': /Lucas 1, 67-79/, '25': /Juan 1, 1-18/, '27': /Lucas 2, 22-40/ };
+  for (const [day, reference] of Object.entries(expected)) {
+    const result = await preparePdfMessage(`2026-12-${day}`, () => { throw new Error('Must use reviewed Chile snapshot'); });
+    const readings = result.payload.readings;
+    assert.match(readings.sections.at(-1).reference, reference);
+    assert.match(result.payload.caption, /Eucaristía Diaria/);
+    assert.equal(readings.sections.length, ['25', '27'].includes(day) ? 4 : 3);
+    if (day === '27') {
+      assert.match(readings.sections[0].reference, /Génesis/);
+      assert.match(readings.sections[2].reference, /Hebreos/);
+    }
+  }
+});
+test('Chile snapshot validator rejects wrong dates, sources and missing readings', () => {
+  const { validateChileReadings } = require('./dominicosPdf');
+  const original = require('../data/readings-chile-2026-12.json')['2026-12-12'];
+  for (const mutate of [r => { r.date = '2026-12-13'; }, r => { r.sourceUrl = 'https://example.com'; },
+    r => { r.sections.splice(1, 1); }, r => { r.sections[0].paragraphs = []; }]) {
+    const row = structuredClone(original); mutate(row);
+    assert.throws(() => validateChileReadings(row, '2026-12-12'));
+  }
+});
 function readingFixture(url, sunday = false) {
   return `<a href="${url}">PDF</a><div class="${sunday ? 'contenido-homilia' : 'contenido-dia'}">` +
     ['Primera lectura', 'Salmo', ...(sunday ? ['Segunda lectura'] : []), 'Evangelio del día'].map(title =>

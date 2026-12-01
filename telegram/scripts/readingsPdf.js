@@ -3,9 +3,10 @@ const BLUE = '#003366';
 const GOLD = '#e6a827';
 
 function renderReadingsPdf(readings) {
+  const sourceName = readings.sourceName || 'Dominicos.org';
   return new Promise((resolve, reject) => {
     const doc = new PDFDocument({ size: 'A4', margins: { top: 185, bottom: 65, left: 48, right: 48 },
-      bufferPages: true, info: { Title: `Evangelio y lecturas - ${readings.date}`, Author: 'Camino de Fe', Subject: 'Lecturas del día. Fuente: Dominicos.org' } });
+      bufferPages: true, info: { Title: `Evangelio y lecturas - ${readings.date}`, Author: 'Camino de Fe', Subject: `Lecturas del día. Fuente: ${sourceName}` } });
     const chunks = [];
     doc.on('data', chunk => chunks.push(chunk));
     doc.on('error', reject);
@@ -63,7 +64,7 @@ function renderReadingsPdf(readings) {
         doc.switchToPage(i);
         const y = doc.page.height - 45;
         doc.moveTo(48, y - 12).lineTo(doc.page.width - 48, y - 12).lineWidth(0.5).strokeColor('#dbe4ec').stroke();
-        doc.font('Helvetica').fontSize(8).fillColor('#596775').text('Fuente de las lecturas: Dominicos.org', 48, y, { lineBreak: false });
+        doc.font('Helvetica').fontSize(8).fillColor('#596775').text(`Fuente de las lecturas: ${sourceName}`, 48, y, { lineBreak: false });
         doc.link(48, y, 180, 10, readings.sourceUrl);
         doc.text(`${i + 1} / ${pages.count}`, doc.page.width - 80, y, { lineBreak: false });
       }

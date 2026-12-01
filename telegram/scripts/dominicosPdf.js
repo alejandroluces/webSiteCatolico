@@ -1,5 +1,6 @@
 const cheerio = require('cheerio');
 const { renderReadingsPdf } = require('./readingsPdf');
+const chileReadings = require('../data/readings-chile-2026-12.json');
 const ORIGIN = 'https://www.dominicos.org';
 const MAX_PDF_BYTES = 10 * 1024 * 1024;
 
@@ -60,6 +61,15 @@ async function downloadPdf(url, fetchImpl = fetch) {
 
 async function preparePdfMessage(date, fetchImpl = fetch) {
   const day = datedPath(date);
+  if (Object.hasOwn(chileReadings, date)) {
+    const readings = structuredClone(chileReadings[date]);
+    validateChileReadings(readings, date);
+    await renderReadingsPdf(readings);
+    return { method: 'sendDocument', payload: {
+      document: 'attach://lecturas', readings,
+      caption: `Evangelio y lecturas del día · ${date}\nCamino de Fe · Fuente: ${readings.sourceName}`,
+    } };
+  }
   const days = datedPaths(date);
   // The dated weekday endpoint redirects to the homily on Sundays and feasts.
   const response = await request(`${ORIGIN}/predicacion/evangelio-del-dia/${day}/`, fetchImpl);
@@ -113,4 +123,15 @@ function extractReadings(html, date, sourceUrl) {
   return { date, sourceUrl, sections };
 }
 
-module.exports = { extractPdfUrl, downloadPdf, preparePdfMessage, extractReadings };
+function validateChileReadings(readings, date) {
+  datedPath(date);
+  if (readings.date !== date || readings.sourceUrl !== `https://www.eucaristiadiaria.cl/dia_cal.php?fecha=${date}` ||
+      readings.sourceName !== 'Eucaristía Diaria (Santiago)' || !Array.isArray(readings.sections) ||
+      !['first,psalm,gospel', 'first,psalm,second,gospel'].includes(readings.sections.map(s => s.kind).join(',')) ||
+      readings.sections.some(s => !s.title?.trim() || !s.reference?.trim() || !Array.isArray(s.paragraphs) ||
+        !s.paragraphs.length || s.paragraphs.some(p => typeof p !== 'string' || !p.trim()))) {
+    throw new Error('Lecturas revisadas de Chile incompletas o con fecha/fuente incorrecta.');
+  }
+}
+
+module.exports = { extractPdfUrl, downloadPdf, preparePdfMessage, extractReadings, validateChileReadings };

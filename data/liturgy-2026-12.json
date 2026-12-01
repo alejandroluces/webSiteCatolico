@@ -1,0 +1,27 @@
+{
+  "month": "2026-12",
+  "sources": ["https://gcatholic.org/calendar/2026/CL-es", "https://www.iglesia.cl/tiempos_liturgicos.php", "https://www.iglesia.cl/especiales/navidad/lecturas.php"],
+  "notes": "Chile, ciclo B. Adviento hasta la mañana del 24; Navidad desde la celebración vespertina del 24. Los metadatos diarios del 24 corresponden a la misa de la mañana. Gaudete admite morado o rosado; se usa Morado. Las conmemoraciones facultativas no sustituyen las ferias privilegiadas ni la octava.",
+  "celebrations": [
+    [3, "San Francisco Javier, presbítero", "memorial", "Blanco", 5],
+    [4, "San Juan Damasceno, presbítero y doctor de la Iglesia", "optional_memorial", "Blanco", 3],
+    [6, "Segundo domingo de Adviento", "special", "Morado", 9],
+    [7, "San Ambrosio, obispo y doctor de la Iglesia", "memorial", "Blanco", 5],
+    [8, "Inmaculada Concepción de la Bienaventurada Virgen María", "solemnity", "Blanco", 10],
+    [9, "San Juan Diego Cuauhtlatoatzin", "optional_memorial", "Blanco", 3],
+    [10, "Nuestra Señora de Loreto", "optional_memorial", "Blanco", 3],
+    [11, "San Dámaso I, papa", "optional_memorial", "Blanco", 3],
+    [12, "Nuestra Señora de Guadalupe, Patrona de América", "feast", "Blanco", 7, true],
+    [13, "Tercer domingo de Adviento (Gaudete)", "special", "Morado", 9],
+    [14, "San Juan de la Cruz, presbítero y doctor de la Iglesia", "memorial", "Blanco", 5],
+    [20, "Cuarto domingo de Adviento", "special", "Morado", 9],
+    [21, "Conmemoración facultativa de san Pedro Canisio", "optional_memorial", "Morado", 3],
+    [23, "Conmemoración facultativa de san Juan de Kety", "optional_memorial", "Morado", 3],
+    [25, "Natividad del Señor", "solemnity", "Blanco", 10],
+    [26, "San Esteban, protomártir", "feast", "Rojo", 7],
+    [27, "Sagrada Familia de Jesús, María y José", "feast", "Blanco", 8],
+    [28, "Santos Inocentes, mártires", "feast", "Rojo", 7],
+    [29, "Conmemoración facultativa de santo Tomás Becket", "optional_memorial", "Blanco", 3],
+    [31, "Conmemoración facultativa de san Silvestre I, papa", "optional_memorial", "Blanco", 3]
+  ]
+}

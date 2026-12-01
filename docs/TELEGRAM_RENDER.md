@@ -82,6 +82,14 @@ No se necesitan las credenciales de Green API ni ElevenLabs para Telegram.
 
 ## Contenido y recuperación
 
+Para diciembre de 2026 se incorporan lecturas revisadas de Chile para los días
+12, 24, 25 y 27 en `telegram/data/readings-chile-2026-12.json`. El PDF y su pie
+usan Eucaristía Diaria (Santiago): Guadalupe, misa de la mañana del 24,
+Navidad del día y Sagrada Familia del ciclo B. Se valida fecha, fuente y
+secuencia de lecturas. El resto de fechas sigue consultando Dominicos.
+Estas instantáneas requieren desplegar `telegram/` en Render; no basta con
+actualizar Supabase. Véase `specs/PDF_CHILE_DICIEMBRE_2026.md`.
+
 El emisor lee `daily_content`: `type=gospel`, `is_active=true`, `status=published`
 y fecha de Santiago. Exige evangelio y oración no vacíos. Publica `telegram/assets/Santisimo.png`,
 evangelio, oración y los dos audios existentes si están disponibles. Los textos
