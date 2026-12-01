@@ -29,7 +29,11 @@ Calendario contrastado con [GCatholic Chile 2026](https://gcatholic.org/calendar
 
 ## Publicación y pendientes
 
-Contenido de Supabase publicado y validado. La verificación de los despliegues de los archivos está en curso y se anotará al concluir.
+Contenido de Supabase publicado y validado. Revisión de código y archivos publicada en `master`: `5a83992ad55441c78017b4bd1fb5e0a778649ce2`.
+
+- Netlify: despliegue de producción [`6b0f448fee1eda59c14c33a4`](https://app.netlify.com/sites/c6efdc15-59fe-4bce-865e-7105edd0cf11/deploys/6b0f448fee1eda59c14c33a4), estado `ready`, correspondiente a esa revisión. Los 87 archivos de diciembre (62 JSON y 25 imágenes) servidos por `https://caminodefe.cl` coinciden con los archivos locales validados.
+- Render: despliegue [`dep-dc7kbcu1egvs73d2t0mg`](https://dashboard.render.com/cron/crn-d5b8r7tactks738ga2o0), estado `live`, misma revisión, finalizado el 1 de diciembre a las 22:13:55 UTC. Reconstrucción con caché limpia tras no iniciarse el despliegue automático. Build correcto y cero vulnerabilidades informadas por `npm ci`; no se disparó una ejecución del cron.
+- Horario confirmado después de publicar: `30 09 * * *`, sin cambios. No quedan despliegues necesarios pendientes para el contenido del mes.
 
 El cron del 1 de diciembre falló antes de esta actualización por ausencia de evangelio con oración. No se ha reenviado esa jornada; cualquier recuperación del envío requiere una decisión posterior del responsable del canal. Los envíos siguientes quedan sujetos a la ejecución diaria de Render y a la disponibilidad de Telegram y de las fuentes externas de PDFs. No se han enviado publicaciones anticipadas.
 
