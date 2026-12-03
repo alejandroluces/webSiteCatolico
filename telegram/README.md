@@ -30,5 +30,6 @@ Dominicos, la preparación falla antes de enviar mensajes; el cron debe reintent
 Las fechas ya marcadas como `sent` no reciben un PDF retroactivo.
 
 La imagen fija del evangelio es `assets/Santisimo.png`, copia exacta de
-`public/images/Santisimo.png`. Se sube como foto antes del texto y no requiere URL
-pública. Mantener ambas copias sincronizadas al reemplazar la imagen.
+`public/images/Santisimo.png`. Se sube con el evangelio como pie de foto (hasta
+1024 caracteres); el texto restante continúa en mensajes posteriores sin repetir
+el título. No requiere URL pública. Mantener ambas copias sincronizadas al reemplazar la imagen.

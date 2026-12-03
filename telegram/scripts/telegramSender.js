@@ -55,10 +55,14 @@ function buildMessages(content, date, { audio = true, image = true, siteUrl } = 
   }
   const reference = content.gospel?.reference || content.reference || '';
   const messages = [];
-  if (image) messages.push({
-    method: 'sendPhoto', payload: { photo: DAILY_PHOTO, caption: `Evangelio del día · ${date}` },
-  });
-  for (const text of [`Evangelio del día · ${date}\n${reference}\n\n${gospel}`, `Oración de la mañana · ${date}\n\n${prayer}`]) {
+  let gospelText = `Evangelio del día · ${date}\n${reference}\n\n${gospel}`.trim();
+  if (image) {
+    // Telegram photo captions allow 1024 characters; keep any overflow in order.
+    const caption = splitText(gospelText, 1024)[0];
+    messages.push({ method: 'sendPhoto', payload: { photo: DAILY_PHOTO, caption } });
+    gospelText = gospelText.slice(caption.length).trim();
+  }
+  for (const text of [gospelText, `Oración de la mañana · ${date}\n\n${prayer}`]) {
     for (const chunk of splitText(text)) messages.push({ method: 'sendMessage', payload: { text: chunk } });
   }
   if (audio) {

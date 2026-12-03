@@ -199,7 +199,7 @@ test('requires both texts and matching date; reuses existing media', () => {
   assert.throws(() => buildMessages({ ...content, prayer: '' }, content.date));
   assert.throws(() => buildMessages(content, '2026-10-06'));
   const plan = buildMessages({ ...content, image_url: '/image.png', gospel_audio_url: 'https://example.com/a.mp3' }, content.date, { siteUrl: 'https://example.com' });
-  assert.deepEqual(plan.map((p) => p.method), ['sendPhoto', 'sendMessage', 'sendMessage', 'sendAudio']);
+  assert.deepEqual(plan.map((p) => p.method), ['sendPhoto', 'sendMessage', 'sendAudio']);
   assert.equal(plan[0].payload.photo, 'attach://santisimo');
   assert.throws(() => buildMessages({ ...content, gospel_audio_url: 'file:///secret' }, content.date));
 });
@@ -209,10 +209,27 @@ test('daily photo is always Santisimo even when content has no image or a differ
     const plan = buildMessages({ ...content, image_url }, content.date);
     assert.equal(plan[0].method, 'sendPhoto');
     assert.equal(plan[0].payload.photo, 'attach://santisimo');
-    assert.match(plan[1].payload.text, /Evangelio/);
+    assert.equal(plan[0].payload.caption, `Evangelio del día · ${content.date}\nLucas\n\nEvangelio`);
+    assert.match(plan[1].payload.text, /Oración de la mañana/);
     assert.equal(plan.filter((m) => m.method === 'sendPhoto').length, 1);
   }
   assert.equal(buildMessages(content, content.date, { image: false })[0].method, 'sendMessage');
+});
+
+test('photo caption boundaries preserve the full gospel without duplicating its title', () => {
+  const heading = `Evangelio del día · ${content.date}\nLucas\n\n`;
+  for (const length of [1025, 1026, 6000]) {
+    const gospel = 'a'.repeat(1023 - heading.length) + '🙏' + 'b'.repeat(length - 1025);
+    const plan = buildMessages({ ...content, content: gospel }, content.date);
+    const parts = [plan[0].payload.caption, ...plan.slice(1, -1).map(m => m.payload.text)];
+    assert.equal(parts.join(''), heading + gospel);
+    assert.ok(parts[0].length <= 1024);
+    assert.ok(parts.slice(1).every(text => text.length <= 4000));
+    assert.ok(parts.every(text => !/[\uD800-\uDBFF]$/.test(text)));
+  }
+  const exact = buildMessages({ ...content, content: 'a'.repeat(1024 - heading.length) }, content.date);
+  assert.equal(exact.length, 2);
+  assert.equal(exact[0].payload.caption.length, 1024);
 });
 
 test('uploads the exact bundled PNG with multipart and retries 429 without losing the image', async () => {
@@ -225,6 +242,7 @@ test('uploads the exact bundled PNG with multipart and retries 429 without losin
     assert.equal(options.headers['Content-Type'], undefined);
     assert.ok(options.body instanceof FormData);
     assert.equal(options.body.get('photo'), 'attach://santisimo');
+    assert.equal(options.body.get('caption'), `Evangelio del día · ${content.date}\nLucas\n\nEvangelio`);
     assert.equal(options.body.get('chat_id'), '-1001');
     assert.equal(options.body.get('allow_paid_broadcast'), 'false');
     const photo = options.body.get('santisimo');
