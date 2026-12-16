@@ -1,10 +1,23 @@
 const { test } = require('node:test');
+const { inParisWindow } = require('./telegramSender.js');
 const assert = require('node:assert/strict');
 const { dateInZone, validateDate, splitText, buildMessages, createTelegram, createStore, publish, main } = require('./telegramSender.js');
 
 const content = { date: '2026-10-05', content: 'Evangelio', prayer: 'Oración', reference: 'Lucas' };
 const messages = buildMessages(content, content.date, { image: false });
 const noWait = async () => {};
+test('one Paris slot per day across both DST transitions, including late starts', async () => {
+  for (const [day, expected] of [['2026-03-28', 9], ['2026-03-29', 8], ['2026-10-24', 8], ['2026-10-25', 9]]) {
+    for (const hour of [8, 9]) {
+      for (const delay of [0, 5, 59]) {
+        const now = new Date(day + 'T00:00:00Z');
+        now.setUTCHours(hour, 30 + delay);
+        assert.equal(inParisWindow(now), hour === expected);
+        if (hour !== expected) await main(['--execute'], { RENDER: 'true', TELEGRAM_ENABLED: 'true' }, now);
+      }
+    }
+  }
+});
 const { extractPdfUrl, downloadPdf, preparePdfMessage, extractReadings } = require('./dominicosPdf');
 const pdfUrl = 'https://www.dominicos.org/predicacion/pdf-evangelio-del-dia/16-10-2026.pdf';
 const fakePdf = Buffer.from('%PDF-1.4\nfixture\n%%EOF');

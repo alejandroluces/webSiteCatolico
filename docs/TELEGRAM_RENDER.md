@@ -28,13 +28,14 @@ El modo `send-excel` y su workflow de GitHub se retiran; no hay envío desde Exc
 - Root Directory: `telegram`.
 - Build Command requerido para el PDF personalizado: `npm ci && node --check scripts/telegramSender.js`.
 - Command: `node scripts/telegramSender.js --execute`.
-- Schedule: `30 09 * * *` (09:30 UTC, todos los días).
+- Schedule: `30 8,9 * * *` (08:30 y 09:30 UTC, todos los días).
 - Auto-Deploy: On Commit.
 
-El horario real es 09:30 UTC, no las 07:00 Santiago descritas por la antigua
-función de Netlify. Se conserva el horario de Render: la hora local de Chile
-variará con el horario de verano. `TELEGRAM_TIMEZONE` determina la fecha del
-contenido, no cambia el horario del cron.
+La publicación se programa a las 10:30 de Europe/Paris todo el año.
+En Render, `--execute` solo publica si arranca entre las 10:30 y las 11:29
+de París. Las demás ejecuciones, incluidas las manuales fuera de esa franja,
+terminan con `skipped` antes de contactar con Supabase o Telegram.
+`TELEGRAM_TIMEZONE` sigue determinando la fecha del contenido.
 
 ## Activación
 

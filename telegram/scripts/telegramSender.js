@@ -201,15 +201,27 @@ async function publish({ store, telegram, chatId, date, messages, wait = sleep }
   return { status: 'sent', date, messages: ids.length };
 }
 
-async function main(args = process.argv.slice(2), env = process.env) {
+// Render starts at 08:30 and 09:30 UTC. Only one slot matches Paris time.
+function inParisWindow(now) {
+  const clock = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  }).format(now);
+  return clock >= '10:30' && clock < '11:30';
+}
+
+async function main(args = process.argv.slice(2), env = process.env, now = new Date()) {
   const allowed = /^(--dry-run|--execute|--check|--date=\d{4}-\d{2}-\d{2}|--file=.+)$/;
   if (args.some((arg) => !allowed.test(arg))) throw new Error('Argumento desconocido. Usa --dry-run, --check o --execute; --date=YYYY-MM-DD y --file=ruta son opcionales.');
   const modes = ['--dry-run', '--execute', '--check'].filter((mode) => args.includes(mode));
   if (modes.length !== 1) throw new Error('Selecciona exactamente un modo: --dry-run, --check o --execute.');
-  const date = validateDate(args.find((arg) => arg.startsWith('--date='))?.slice(7) || dateInZone(new Date(), env.TELEGRAM_TIMEZONE || 'America/Santiago'));
+  const date = validateDate(args.find((arg) => arg.startsWith('--date='))?.slice(7) || dateInZone(now, env.TELEGRAM_TIMEZONE || 'America/Santiago'));
   const file = args.find((arg) => arg.startsWith('--file='))?.slice(7);
   if (file && modes[0] !== '--dry-run') throw new Error('--file solo se permite con --dry-run. Los envíos reales leen Supabase.');
   if (modes[0] === '--execute' && env.TELEGRAM_ENABLED !== 'true') throw new Error('Envío desactivado: configura TELEGRAM_ENABLED=true después de verificar --check.');
+  if (modes[0] === '--execute' && env.RENDER === 'true' && !inParisWindow(now)) {
+    console.log(JSON.stringify({ status: 'skipped', date, schedule: '10:30 Europe/Paris' }));
+    return;
+  }
   const store = file ? null : createStore(env);
   const content = file ? JSON.parse((await fs.readFile(file, 'utf8')).replace(/^\uFEFF/, '')) : await store.content(date);
   const messages = buildMessages(content, date, { audio: env.TELEGRAM_INCLUDE_AUDIO !== 'false', image: env.TELEGRAM_INCLUDE_IMAGE !== 'false', siteUrl: env.TELEGRAM_SITE_URL });
@@ -230,5 +242,5 @@ async function main(args = process.argv.slice(2), env = process.env) {
   console.log(JSON.stringify(await publish({ store, telegram, chatId: String(chat.id), date, messages })));
 }
 
-module.exports = { dateInZone, validateDate, splitText, buildMessages, createStore, createTelegram, publish, main };
+module.exports = { dateInZone, validateDate, splitText, buildMessages, createStore, createTelegram, publish, main, inParisWindow };
 if (require.main === module) main().catch((error) => { console.error(error.message); process.exitCode = 1; });
